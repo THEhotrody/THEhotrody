@@ -1,4 +1,4 @@
-📍 ## SYS HOST
+## 📍 SYS HOST
 
 17+ bodily
 
@@ -8,7 +8,7 @@ VERY hyperfixated on Dead Plate / Tombs Serial Slashing
 
 ALWAYS in ss2
 
-🎂 ## MAY 3RD
+ ## 🎂 MAY 3RD
 
 Maybe?? autistic (not self diagnosing)
 
