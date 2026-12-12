@@ -12,4 +12,4 @@ ALWAYS in ss2
 
 Maybe?? autistic (not self diagnosing)
 
-Not comfortable with topics about extreme / graphic gor
+Not comfortable with topics about extreme / graphic gore
